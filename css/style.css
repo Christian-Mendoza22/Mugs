@@ -11,7 +11,8 @@ body {
    font-weight: 800;
 }
 .highlight {
-   color: #e76f51;
+   /* color: #e76f51; */
+   color: #fb3b7c;
 }
 
 /* =========================
@@ -33,7 +34,8 @@ body {
 ========================= */
 .hero {
    padding: 100px 0;
-   background: #fff3e8;
+   /* background: #fff3e8; */
+   background: #f5e7ec;
 }
 .hero h1 {
    line-height: 1.1;
@@ -82,7 +84,8 @@ body {
 ========================= */
 .story-section {
    padding: 100px 0;
-   background: #f8f4ef;
+   /* background: #f8f4ef; */
+   background: #f5e7ec;
 }
 
 /* =========================
@@ -139,8 +142,9 @@ body {
   CTA
 ========================= */
 .cta-section {
-   padding: 80px 0;
-   background: #e76f51;
+   padding: 40px 0;
+   /* background: #e76f51; */
+   background: #fb3b7c;
    color: white;
 }
 
@@ -148,8 +152,9 @@ body {
   FOOTER
 ========================= */
 footer {
-   padding: 40px 0;
-   background: #222;
+   padding: 15px 0;
+   /* background: #222; */
+   background: #0e1e35;
    color: white;
 }
 
@@ -169,4 +174,9 @@ footer {
    .gallery-item img {
        height: 280px;
    }
+}
+
+/* CUSTOM */
+.btn-dark {
+    background-color: #0e1e35 !important;
 }
