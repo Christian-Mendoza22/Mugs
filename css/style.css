@@ -1,0 +1,172 @@
+/* =========================
+  GLOBAL
+========================= */
+body {
+   font-family: Arial, sans-serif;
+   color: #333;
+   background: #fff;
+}
+.brand {
+   font-size: 1.6rem;
+   font-weight: 800;
+}
+.highlight {
+   color: #e76f51;
+}
+
+/* =========================
+  NAVIGATION
+========================= */
+.navbar {
+   padding: 15px 0;
+}
+.nav-link {
+   margin-left: 10px;
+   font-weight: 500;
+}
+.nav-link:hover {
+   color: #e76f51;
+}
+
+/* =========================
+  HERO
+========================= */
+.hero {
+   padding: 100px 0;
+   background: #fff3e8;
+}
+.hero h1 {
+   line-height: 1.1;
+}
+.hero-image {
+   max-height: 500px;
+   object-fit: cover;
+   border-radius: 40px;
+}
+
+/* =========================
+  BUTTONS
+========================= */
+.btn-dark {
+   border-radius: 30px;
+   padding: 12px 25px;
+}
+.btn-outline-dark {
+   border-radius: 30px;
+   padding: 12px 25px;
+}
+
+/* =========================
+  MUG CARDS
+========================= */
+.mug-card {
+   border: none;
+   border-radius: 20px;
+   overflow: hidden;
+   transition:
+       transform 0.3s ease,
+       box-shadow 0.3s ease;
+}
+.mug-card:hover {
+   transform: translateY(-10px);
+   box-shadow:
+       0 15px 40px rgba(0, 0, 0, 0.12);
+}
+.mug-card img {
+   height: 300px;
+   object-fit: cover;
+}
+
+/* =========================
+  STORY
+========================= */
+.story-section {
+   padding: 100px 0;
+   background: #f8f4ef;
+}
+
+/* =========================
+  GALLERY
+========================= */
+.gallery-item {
+   overflow: hidden;
+   border-radius: 20px;
+}
+.gallery-item img {
+   width: 100%;
+   height: 350px;
+   object-fit: cover;
+   transition:
+       transform 0.5s ease;
+}
+.gallery-item:hover img {
+   transform: scale(1.08);
+}
+
+/* =========================
+  VALUE CARDS
+========================= */
+.value-card {
+   text-align: center;
+   padding: 40px 25px;
+   background: white;
+   border-radius: 20px;
+   transition:
+       transform 0.3s ease;
+}
+.value-card:hover {
+   transform: translateY(-8px);
+}
+.emoji {
+   font-size: 50px;
+   margin-bottom: 20px;
+}
+
+/* =========================
+  CONTACT
+========================= */
+.contact-form {
+   padding: 35px;
+   background: #f8f4ef;
+   border-radius: 25px;
+}
+.form-control {
+   padding: 13px;
+   border-radius: 12px;
+}
+
+/* =========================
+  CTA
+========================= */
+.cta-section {
+   padding: 80px 0;
+   background: #e76f51;
+   color: white;
+}
+
+/* =========================
+  FOOTER
+========================= */
+footer {
+   padding: 40px 0;
+   background: #222;
+   color: white;
+}
+
+/* =========================
+  MOBILE
+========================= */
+@media (max-width: 768px) {
+   .hero {
+       padding: 70px 0;
+   }
+   .hero h1 {
+       font-size: 42px;
+   }
+   .hero-image {
+       margin-top: 30px;
+   }
+   .gallery-item img {
+       height: 280px;
+   }
+}
